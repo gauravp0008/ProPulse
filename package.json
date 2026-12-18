@@ -1,0 +1,33 @@
+{
+  "name": "propulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProPulse project monitoring and early warnings for Team Yukti",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types tests/portfolio.mjs && node --experimental-strip-types tests/storage.mjs",
+    "format": "prettier --write app tests index.html vite.config.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.95.0",
+    "lucide-react": "1.31.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.0.2",
+    "fake-indexeddb": "6.2.9",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "vite": "^8.0.13"
+  }
+}
